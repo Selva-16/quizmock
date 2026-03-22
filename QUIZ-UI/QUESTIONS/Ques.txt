@@ -1,0 +1,56 @@
+1. How do you check the system specifications (RAM, CPU, OS version) in Windows 10?
+👉 Go to Settings → System → About or press Windows + Pause/Break.
+
+2. How do you create a new user account in Windows 10?
+👉 Go to Settings → Accounts → Family & other users → Add someone else to this PC.
+
+3. How can you change the screen resolution in Windows 10?
+👉 Right-click Desktop → Display settings → Resolution.
+
+4. How do you disable startup programs in Windows 10?
+👉 Open Task Manager → Startup tab → Disable unwanted apps.
+
+5. How do you map a network drive in Windows 10?
+👉 Open File Explorer → This PC → Map Network Drive → Enter path.
+
+6. How do you enable the firewall in Windows 10?
+👉 Go to Control Panel → Windows Defender Firewall → Turn on Firewall.
+
+7. How do you check the IP address of your Windows 10 machine?
+👉 Open Command Prompt and type ipconfig.
+
+8. How do you perform disk cleanup in Windows 10?
+👉 Search Disk Cleanup → Select drive → Delete unnecessary files.
+
+9. How do you reset your Windows 10 PC to factory settings?
+👉 Go to Settings → Update & Security → Recovery → Reset this PC.
+
+10. How do you manage power settings in Windows 10?
+👉 Go to Control Panel → Power Options.
+
+11. How do you configure and manage disk partitions in Windows 10?
+👉 Right-click Start → Disk Management.
+
+12. How do you reset Windows 10 without losing personal files?
+👉 Settings → Recovery → Reset this PC → Keep my files.
+
+13. How do you troubleshoot and fix a non-booting Windows 10 system?
+👉 Use Startup Repair from Advanced Boot Options.
+
+14. How do you configure Group Policy settings in Windows 10?
+👉 Press Windows + R → type gpedit.msc.
+
+15. How do you configure Windows 10 for Remote Desktop access?
+👉 Go to Settings → System → Remote Desktop → Enable.
+
+16. How do you configure performance monitoring using Performance Monitor?
+👉 Search Performance Monitor → Add counters → Monitor system performance.
+
+17. How do you view detailed information about running processes in Task Manager?
+👉 Open Task Manager → Processes/Details tab.
+
+18. How do you monitor network activity using Resource Monitor?
+👉 Open Resource Monitor → Network tab.
+
+19. What are some basic troubleshooting steps for a Windows 10 operating system?
+👉 Restart PC, check updates, scan for viruses, check drivers, run troubleshooters.
